@@ -1,8 +1,7 @@
 pipeline {
   agent any
   stages {
-    steps{
-      stage('Check out') {
+      stage('Checkout') {
         steps {
           echo 'Check out...'
         }
@@ -19,4 +18,3 @@ pipeline {
       }
     }
   }
-}
